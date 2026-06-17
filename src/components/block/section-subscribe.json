@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_block_section_subscribes",
+  "info": {
+    "displayName": "sectionSubscribe",
+    "icon": "envelop"
+  },
+  "options": {},
+  "attributes": {
+    "heading_title": {
+      "type": "component",
+      "component": "shared.heading",
+      "repeatable": false
+    },
+    "newsletter": {
+      "type": "component",
+      "component": "shared.newsletter",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

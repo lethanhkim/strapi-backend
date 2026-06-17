@@ -1,0 +1,52 @@
+{
+  "collectionName": "components_block_section_showcases",
+  "info": {
+    "displayName": "sectionShowcase",
+    "icon": "crown"
+  },
+  "options": {},
+  "attributes": {
+    "center_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "center_title": {
+      "type": "string"
+    },
+    "bottom_left_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "top_right_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "bottom_right_text": {
+      "type": "string"
+    },
+    "top_left_infor": {
+      "type": "component",
+      "component": "shared.material-info",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

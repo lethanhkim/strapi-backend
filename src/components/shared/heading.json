@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_shared_headings",
+  "info": {
+    "displayName": "heading",
+    "icon": "brush"
+  },
+  "options": {},
+  "attributes": {
+    "sub_title": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "layout": {
+      "type": "enumeration",
+      "enum": [
+        "left",
+        "right",
+        "center"
+      ]
+    },
+    "style": {
+      "type": "enumeration",
+      "enum": [
+        "white",
+        "black"
+      ]
+    }
+  },
+  "config": {}
+}

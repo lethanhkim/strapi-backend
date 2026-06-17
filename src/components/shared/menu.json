@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_shared_menus",
+  "info": {
+    "displayName": "menu_list",
+    "icon": "apps"
+  },
+  "options": {},
+  "attributes": {
+    "name_menu": {
+      "type": "string"
+    },
+    "price": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

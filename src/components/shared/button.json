@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_shared_buttons",
+  "info": {
+    "displayName": "button"
+  },
+  "options": {},
+  "attributes": {
+    "btn_text": {
+      "type": "string"
+    },
+    "btn_link": {
+      "type": "string"
+    },
+    "variant": {
+      "type": "enumeration",
+      "enum": [
+        "primary",
+        "secondary",
+        "outline",
+        "arrow"
+      ]
+    },
+    "target": {
+      "type": "boolean"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_block_section_client_says",
+  "info": {
+    "displayName": "sectionClientSay",
+    "icon": "brush"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "sub_title": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Restaurant</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<h1>Learn Strapi</h1>
+
+<div class="wrap" id="app"></div>
+
+<script>
+fetch('http://localhost:1337/api/restaurants?populate=*')
+.then(res => res.json())
+.then(result => {
+
+    let html = '';
+
+    result.data.forEach(item => {
+
+        const title = item.Test || '';
+        const image = item.logo?.url 
+            ? 'http://localhost:1337' + item.logo.url
+            : '';
+
+        html += `
+            <div class="item">
+                ${image ? `<img src="${image}">` : ''}
+                <h3>${title}</h3>
+            </div>
+        `;
+    });
+
+    document.getElementById('app').innerHTML = html;
+
+});
+</script>
+
+</body>
+</html>

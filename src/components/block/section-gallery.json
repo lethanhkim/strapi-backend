@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_block_section_galleries",
+  "info": {
+    "displayName": "sectionGallery",
+    "icon": "chartBubble"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "gallery": {
+      "type": "component",
+      "component": "shared.gallery-item",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

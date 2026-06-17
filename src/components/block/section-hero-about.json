@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_block_section_hero_abouts",
+  "info": {
+    "displayName": "sectionHeroAbout",
+    "icon": "command"
+  },
+  "options": {},
+  "attributes": {
+    "about_img_right": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "heading_title": {
+      "type": "component",
+      "component": "shared.heading",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

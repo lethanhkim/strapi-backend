@@ -1,0 +1,40 @@
+{
+  "collectionName": "components_block_section_surface_abouts",
+  "info": {
+    "displayName": "sectionSurfaceAbout",
+    "icon": "cast"
+  },
+  "options": {},
+  "attributes": {
+    "heading_title": {
+      "type": "component",
+      "component": "shared.heading",
+      "repeatable": false
+    },
+    "button": {
+      "type": "component",
+      "component": "shared.button",
+      "repeatable": false
+    },
+    "surface_img": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "background_color": {
+      "type": "enumeration",
+      "enum": [
+        "dark ",
+        "light",
+        "grey",
+        "white"
+      ]
+    }
+  },
+  "config": {}
+}

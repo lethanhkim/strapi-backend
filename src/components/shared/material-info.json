@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_shared_material_infos",
+  "info": {
+    "displayName": "material_info",
+    "icon": "dashboard"
+  },
+  "options": {},
+  "attributes": {
+    "number": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

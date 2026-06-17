@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_block_section_modules",
+  "info": {
+    "displayName": "sectionModule",
+    "icon": "cog"
+  },
+  "options": {},
+  "attributes": {
+    "heading_title": {
+      "type": "component",
+      "component": "shared.heading",
+      "repeatable": false
+    },
+    "button": {
+      "type": "component",
+      "component": "shared.button",
+      "repeatable": true
+    },
+    "background_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "products": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::product.product"
+    }
+  },
+  "config": {}
+}

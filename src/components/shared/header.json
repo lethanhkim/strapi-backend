@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_shared_headers",
+  "info": {
+    "displayName": "header",
+    "icon": "dashboard"
+  },
+  "options": {},
+  "attributes": {
+    "logo_text": {
+      "type": "string"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "menu": {
+      "type": "component",
+      "component": "shared.menu-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

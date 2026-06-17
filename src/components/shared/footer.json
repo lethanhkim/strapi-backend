@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_shared_footers",
+  "info": {
+    "displayName": "footer",
+    "icon": "server"
+  },
+  "options": {},
+  "attributes": {
+    "logo_text": {
+      "type": "string"
+    },
+    "copyright_text": {
+      "type": "string"
+    },
+    "menu_links": {
+      "type": "component",
+      "component": "shared.menu-item",
+      "repeatable": true
+    },
+    "social_item": {
+      "type": "component",
+      "component": "shared.social-links",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

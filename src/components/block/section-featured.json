@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_block_section_featureds",
+  "info": {
+    "displayName": "sectionPortfolio",
+    "icon": "command"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "portfolios": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::portfolio.portfolio"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_shared_newsletters",
+  "info": {
+    "displayName": "newsletter",
+    "icon": "envelop"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "placeholder": {
+      "type": "string"
+    },
+    "button_text": {
+      "type": "string"
+    },
+    "success_message": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

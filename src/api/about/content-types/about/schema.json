@@ -1,0 +1,26 @@
+{
+  "kind": "singleType",
+  "collectionName": "abouts",
+  "info": {
+    "singularName": "about",
+    "pluralName": "abouts",
+    "displayName": "About"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "sections": {
+      "type": "dynamiczone",
+      "components": [
+        "block.section-client-say",
+        "block.section-hero-about",
+        "block.section-surface-about",
+        "block.section-featured-banner",
+        "block.section-showcase",
+        "block.section-cta-banner"
+      ]
+    }
+  }
+}

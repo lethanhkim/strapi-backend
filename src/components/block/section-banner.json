@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_block_section_banners",
+  "info": {
+    "displayName": "sectionBanner",
+    "icon": "eye"
+  },
+  "options": {},
+  "attributes": {
+    "heading_title": {
+      "type": "component",
+      "component": "shared.heading",
+      "repeatable": true
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

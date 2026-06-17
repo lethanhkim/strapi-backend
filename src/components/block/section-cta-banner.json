@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_block_section_cta_banners",
+  "info": {
+    "displayName": "sectionCTABanner",
+    "icon": "apps"
+  },
+  "options": {},
+  "attributes": {
+    "button": {
+      "type": "component",
+      "component": "shared.button",
+      "repeatable": true
+    },
+    "heading_title": {
+      "type": "component",
+      "component": "shared.heading",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

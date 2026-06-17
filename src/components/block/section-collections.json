@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_block_section_collections",
+  "info": {
+    "displayName": "sectionCollections",
+    "icon": "apps"
+  },
+  "options": {},
+  "attributes": {
+    "heading_title": {
+      "type": "component",
+      "component": "shared.heading",
+      "repeatable": false
+    },
+    "products": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::product.product"
+    }
+  },
+  "config": {}
+}

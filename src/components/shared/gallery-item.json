@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_shared_gallery_items",
+  "info": {
+    "displayName": "gallery_item",
+    "icon": "landscape"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "column": {
+      "type": "enumeration",
+      "enum": [
+        "col-lg-3",
+        "col-lg-4",
+        "col-lg-6",
+        "col-lg-8",
+        "col-lg-12"
+      ]
+    }
+  },
+  "config": {}
+}

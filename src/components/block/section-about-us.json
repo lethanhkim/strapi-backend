@@ -1,0 +1,54 @@
+{
+  "collectionName": "components_block_section_aboutuses",
+  "info": {
+    "displayName": "sectionAboutUs",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "sub_title": {
+      "type": "string"
+    },
+    "heading_title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "about_img": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "muti_image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "button": {
+      "type": "component",
+      "component": "shared.button",
+      "repeatable": true
+    },
+    "background_color": {
+      "type": "enumeration",
+      "enum": [
+        "dark",
+        "light",
+        "grey",
+        "white"
+      ]
+    }
+  },
+  "config": {}
+}
